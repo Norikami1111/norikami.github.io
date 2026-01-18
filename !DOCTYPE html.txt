@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Your Name | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Your Name</h1>
+    <p>Aspiring student | Creative | Problem Solver</p>
+    <a href="#projects" class="btn">View My Work</a>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am a motivated student with experience in leadership, marketing,
+      and creative projects. This portfolio showcases my work for university applications.
+    </p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="projects-grid">
+      <!-- PROJECT CARD -->
+      <div class="project-card">
+        <img src="assets/thumbnails/project1.png" alt="Project image">
+        <h3>Project Title</h3>
+        <p>Short description of what you did, skills used, and impact.</p>
+        <a href="#" target="_blank">View Project</a>
+      </div>
+
+      <!-- DUPLICATE THIS BLOCK TO ADD MORE PROJECTS -->
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: yourname@email.com</p>
+    <p>LinkedIn / Instagram / GitHub</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Your Name</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
